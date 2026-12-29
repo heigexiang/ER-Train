@@ -1,0 +1,5 @@
+# Reference environment for Python 3.12. See docs/setup.md for native backends.
+torch==2.14.1
+transformers==5.20.1
+numpy==2.3.5
+psutil==7.2.2

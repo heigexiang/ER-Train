@@ -1,0 +1,8 @@
+include .gitattributes .gitignore CITATION.cff LICENSE NOTICE.md README.md requirements-tested.txt
+include docs/golore.md docs/mecefo.md docs/setup.md
+include examples/train.py examples/train_golore.py examples/train_mecefo.py examples/prepare_golore.py
+include configs/golore/cpu-deepspeed-projected.json configs/golore/cpu-deepspeed-factorized.json
+include configs/golore/deepspeed-projected.json configs/golore/deepspeed-factorized.json
+include configs/golore/megatron_core-projected.json configs/golore/megatron_core-factorized.json
+include configs/mecefo/cpu-deepspeed.json configs/mecefo/deepspeed.json configs/mecefo/megatron.json
+global-exclude .DS_Store *.py[cod] *.log *.jsonl *.npy *.npz *.pt *.pth *.safetensors

@@ -1,0 +1,27 @@
+{
+  "backend": "megatron",
+  "device": "cuda",
+  "fault_tolerant_strategy": "mecefo",
+  "checkpoint_storage": "live_replica",
+  "export_final_weights": true,
+  "gpus_per_node": [
+    4
+  ],
+  "parallel": {
+    "pp": 2,
+    "dp": 2
+  },
+  "model": {
+    "layers": 4,
+    "hidden": 64,
+    "heads": 4,
+    "ffn": 128,
+    "vocab": 128,
+    "length": 16,
+    "micro_batch": 1,
+    "microbatches": 2,
+    "projection_rank": 4,
+    "precision": "fp32",
+    "lr": 0.0006
+  }
+}
